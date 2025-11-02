@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Array Methods</title>
+
+    <!-- Styles -->
+     <style>
+        h1 {
+            text-transform: uppercase;
+            text-align: center;
+            font-family: 'Times New Roman', Times, serif;
+            font-size: 3.5rem;
+            font-weight: bold;
+            color: black;
+        }
+        .counter-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 5rem;
+            margin-top: 5rem;
+        }
+        .btn {
+            height: 5rem;
+            width:10rem;
+            font-size: 25px;
+            font-weight: bold;
+            text-transform: capitalize;
+            border: none;
+            border-radius: 20px;
+            padding: 1rem   
+        }
+        .btn:hover {
+            cursor: pointer;
+        }
+        .increase {
+            color: #fff;
+            background: #060;
+        }
+        span {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 4.5rem;
+            font-weight: bold;
+            margin-top: 3rem;
+        }
+        span:hover {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-top: 3rem;
+            background: lightgrey;
+        }
+        .decrease {
+            
+            color: #fff;
+            background: #000;
+        }
+        .reset {
+            color: #fff;
+            background: #900;
+        }
+
+     </style>
+</head>
+<body>
+    <h1>counter app</h1>
+
+<main>
+<div class="counter-container">
+    <button type="button" class="btn increase">increase</button>
+    <button type="button" class="btn decrease">decrease</button>
+    <button type="reset" class="btn reset">reset</button>
+</div>
+
+<!-- Counter display -->
+ <div class="update-count">
+    <span>0</span>
+ </div>
+</main>
+
+    <!-- JavaScript -->
+     <script src="counter.js"></script>
+</body>
+</html>
